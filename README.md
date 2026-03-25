@@ -8,11 +8,11 @@ This extension is mostly vibe-coded, so don't expect perfect code, BUT AT LEAST 
 ## Features
  - can read account value
  - can read latest 3 transactions
- - 
+
 ## Installation
 
 Download `Barclays Easybank.lua` and put it into the MoneyMoney extensions folder.
-You can find the folder by clicking *Help* in MoneyMoney menu and then *Show database folder* (or similar).
+You can find the folder by clicking *Help*/*Hilfe* in MoneyMoney menu and then *Show database folder* (or similar).
 Go into the `Extensions` folder and put the file there. You can check if it is correctly installed by going to 
 *Preferences*/*Einstellungen*, then to *Extensions*/*Erweiterungen*, you should see the extension there incl. the 
 version number. Restarting is usually not needed.
